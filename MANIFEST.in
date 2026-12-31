@@ -1,0 +1,7 @@
+include LICENSE THIRD_PARTY_NOTICES*.md LICENSE_DECISION.md INSTALL_ALPHA.md launch_lco.pyw
+include assets/lco.ico
+include scripts/install-alpha.ps1 scripts/uninstall-alpha.ps1 scripts/smoke_dial.py
+recursive-include tests *.py
+include dependency_map.md knowledge_index.json requirements_traceability.csv ARCHITECTURE.md SECURITY.md DEVELOPMENT.md CHANGELOG.md CODEX_CONTEXT.md
+recursive-include docs *.md
+include scripts/current_checks.py scripts/golden_a41.py scripts/audit_mission.py

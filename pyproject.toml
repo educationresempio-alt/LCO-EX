@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lco-local"
+version = "0.1.0a41.post5"
+description = "LCO EX - Local Code Orchestrator for Windows"
+license = "LicenseRef-LCO-EX"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES*.md"]
+requires-python = ">=3.11"
+dependencies = ["pytest>=8,<10", "psutil>=6,<8", "pydantic>=2.0,<3", "cryptography>=43,<47"]
+
+[project.scripts]
+lco = "lco.application.cli:main"
+lco-gui = "lco.gui.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["artifacts", "dist", "build", ".lco-state"]
+
+[tool.setuptools.package-data]
+"lco.knowledge" = ["knowledge_index.json", "requirements_traceability.csv", "dependency_map.md"]

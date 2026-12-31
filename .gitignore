@@ -1,0 +1,42 @@
+# Local runtime state and caches
+.lco-state/
+.lco-logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build intermediates
+build/
+*.egg-info/
+
+# Local development, runtime profiles and generated reports
+.env
+.env.*
+!.env.example
+.venv*/
+.tmp*/
+.audit-tmp/
+.lco-browser/
+.selfrepair-backups/
+dist/
+artifacts/
+recovery-evidence/
+test-workspaces/
+docs/memory/projects/
+*.log
+*.jsonl
+*.db
+*.sqlite*
+*.pem
+*.key
+*.zip
+*.whl
+*.tar.gz
+/LCO_A41_*.json
+/golden-e2e-a41.json
+/golden-e2e-a*.json
+/LCO_A*_FINAL_REPORT.json
+/experience-kb-a*.json
+/real-world-agent-benchmarks-a*.json

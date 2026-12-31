@@ -1,0 +1,44 @@
+requirement_id,requirement,component,test,file,status
+LCO-CH-6.2-GRAPH-001,topological planning,TopologicalPlanner,test_dependency_graph_chapter_8_3.py,src/lco/orchestrator/topological_planner.py,VERIFIED
+LCO-CH-6.2-REPLAN-001,dynamic replanning,DynamicReplanner,test_dynamic_replanner.py,src/lco/orchestrator/dynamic_replanner.py,VERIFIED
+LCO-CH-7.7-VERIFY-001,verification pipeline,VerificationEngine,test_verification_engine_chapter_7_7.py,src/lco/verification/engine.py,VERIFIED
+LCO-CH-7.8-FINAL-001,execution finalization,Finalizer,test_execution_finalization_chapter_7_8.py,src/lco/finalization/finalizer.py,VERIFIED
+DOC-01-USER-GUIDE-001,Italian user installation and operation guide,UserDocumentation,,docs/user/,COMPLETE
+M1-PRODUCT-001,local-first provider coordination,ProductVision,,PRODUCT_VISION.md,FROZEN
+M1-PRODUCT-002,no credential or API-key access,ProductPrinciples,,PRODUCT_PRINCIPLES.md,FROZEN
+M1-02-CAPABILITY-001,deterministic capability discovery,CapabilityDiscovery,test_capability_discovery.py,src/lco/providers/discovery.py,IMPLEMENTED
+ER-001-RESEARCH-001,research before architectural implementation,EngineeringPrinciples,,ENGINEERING_PRINCIPLES.md,FROZEN
+M1-R01-BRIDGE-001,provider bridge pattern review,ProviderBridgeReview,,research/M1_R01_PROVIDER_BRIDGE_REVIEW.md,COMPLETE
+M1-01C-UVP-001,AI orchestration and governance positioning,ProductPositioning,,PRODUCT_POSITIONING.md,FROZEN
+M1-01C-KPI-001,local/cloud quality cost and context KPIs,ProductKPI,,PRODUCT_KPI.md,FROZEN
+M1-01C-NONGOAL-001,permanent product non-goals,ProductNonGoals,,PRODUCT_NON_GOALS.md,FROZEN
+ARCH-2.0-ECON-001,minimum sufficient model economy,MinimumSufficientModelPolicy,,FUTURE_MODEL_ECONOMY.md,FROZEN
+OC-09-AGENTSKILLS-001,AgentSkills SKILL.md parsing and quarantine,AgentSkillParser;OpenClawSkillImporter,test_openclaw_integration.py,src/lco/openclaw/skills.py,IMPLEMENTED_PHASE_1
+OC-09-SCANNER-001,static skill scanner,SkillSecurityScanner,test_openclaw_integration.py,src/lco/openclaw/scanner.py,IMPLEMENTED_PHASE_1
+OC-09-PERMISSION-001,deny-by-default permission manifest,PermissionManifest;FilesystemToolSurface,test_openclaw_integration.py,src/lco/openclaw/models.py;src/lco/openclaw/tools.py,IMPLEMENTED_PHASE_1
+OC-09-PROVENANCE-001,third-party provenance and attribution,OpenClaw provenance,,LCO_OPENCLAW_PROVENANCE.json,RECORDED
+ARCH-2.0-PROVIDER-001,provider-agnostic capability tiers,ProviderCapabilityTiers,,PROVIDER_CAPABILITY_TIERS.md,FROZEN
+PB-01-CONTRACT-001,official client adapter contracts,OfficialClientAdapterContracts,,docs/memory/commands/PB_01_Official_Client_Adapter_Contracts_COMMAND.md,READY
+PI-01-REGISTRY-001,provider capability registry,CapabilityRegistry,test_provider_bridge_orchestration.py,src/lco/orchestration/contracts.py,VERIFIED
+PI-03-HEALTH-001,provider health record and bounded probe,ProviderHealthMonitor,test_provider_bridge_orchestration.py,src/lco/orchestration/health.py,VERIFIED
+PB-02-DRYRUN-001,Codex CLI dry-run contract,CodexDryRunAdapter,test_provider_bridge_orchestration.py,src/lco/orchestration/codex.py,VERIFIED
+DE-05-SCORE-001,minimum sufficient deterministic routing,MinimumSufficientPolicy,test_provider_bridge_orchestration.py,src/lco/orchestration/routing.py,VERIFIED
+CE-01-CONTEXT-001,bounded local context preparation,LocalContextBuilder,test_local_orchestration_flow.py,src/lco/orchestration/local_flow.py,VERIFIED
+CE-03-VERIFY-001,local result verification,LocalVerifier,test_local_orchestration_flow.py,src/lco/orchestration/local_flow.py,VERIFIED
+CE-04-GATE-001,acceptance gate outcomes,AcceptanceGate,test_local_orchestration_flow.py,src/lco/orchestration/local_flow.py,VERIFIED
+CE-05-LOOP-001,bounded local collaboration loop,CollaborationLoop,test_local_orchestration_flow.py,src/lco/orchestration/local_flow.py,VERIFIED
+AE-01-02-BUDGET-001,context cycle and time budgets,CollaborationBudget,test_local_orchestration_flow.py,src/lco/orchestration/local_flow.py,VERIFIED
+AE-03-06-ECON-001,persistent economy and governance metrics,EconomyLedger,test_economy_governance.py,src/lco/economy/ledger.py,VERIFIED
+GV-01-05-GOV-001,payload preview consent audit and human stop,GovernancePrimitives,test_economy_governance.py,src/lco/economy/ledger.py,VERIFIED
+CE-06-08-SESSION-001,session persistence resume and stop,CollaborationSessionStore,test_local_orchestration_flow.py,src/lco/orchestration/local_flow.py,VERIFIED
+LCO-CH-8.3-DEP-001,dependency graph,DependencyGraph,test_dependency_graph_chapter_8_3.py,src/lco/intelligence/dependency_graph.py,VERIFIED
+LCO-CH-9.9-CLOSURE-001,memory closure,MemoryChapterFinalizer,test_wu22d_closure_gate.py,src/lco/memory/finalization.py,FROZEN
+LCO-CH-10-UNKNOWN-001,Chapter 10 specification,Unknown,,NOT_FOUND,NOT_DEMONSTRABLE
+OC-10-P2-CAP-001,low-risk OpenClaw-derived native capability router,OpenClawCapabilityRouter,test_openclaw_phase2_capabilities.py,src/lco/openclaw/capabilities.py,VERIFIED
+OC-10-P2-GUI-001,installed Alpha capability provenance and human results,CapabilitiesView and NewWorkView,test_openclaw_phase2_capabilities.py,src/lco/gui/capabilities_view.py,VERIFIED
+OC-10-P2-WEB-001,bounded public read-only web capability,PublicWebClient,test_openclaw_phase2_capabilities.py,src/lco/openclaw/capabilities.py,VERIFIED_WITH_SOURCE_LIMITATION
+LCO-LIR-001,hardware and Ollama resource governance,LocalIntelligenceResourceManager,test_local_intelligence_resource_manager.py,src/lco/local_intelligence/resource_manager.py,VERIFIED
+LCO-LIR-002,capability and benchmark aware local model routing,LocalModelRouter,test_local_intelligence_resource_manager.py,src/lco/local_intelligence/model_router.py,VERIFIED
+LCO-LIR-003,active resource context and source recovery,ActiveResourceContext,test_local_intelligence_resource_manager.py,src/lco/local_intelligence/context_manager.py,VERIFIED
+LCO-LIR-004,persistent dependency aware intelligence queue,PersistentIntelligenceTaskQueue,test_local_intelligence_resource_manager.py,src/lco/local_intelligence/task_queue.py,VERIFIED
+LCO-LIR-005,independent Planner Verifier Critic completion gate,DeepLocalOrchestrator,test_local_intelligence_resource_manager.py,src/lco/local_intelligence/orchestrator.py,VERIFIED
